@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "cloud-courier",
+  "subject": "an original cloud-island postal courier",
+  "identity": "compact body, orange short cape, tan mailbag, round head, clear boots, navy outlines",
+  "pose": null,
+  "recap": "original cloud-island postal courier (compact body, orange short cape, tan mailbag, round head, clear boots, navy outlines)",
+  "facing": "right",
+  "facing_parts": null,
+  "view": null,
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

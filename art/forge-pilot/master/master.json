@@ -1,0 +1,174 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.2.2"
+  },
+  "created": "2027-01-01T09:11:23.434Z",
+  "name": "cloud-courier",
+  "subject": "an original cloud-island postal courier",
+  "identity_recap": "original cloud-island postal courier (compact body, orange short cape, tan mailbag, round head, clear boots, navy outlines)",
+  "facing": "right",
+  "view": "side view (profile to three-quarter)",
+  "finish": "hd",
+  "class": "hero",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 788,
+    "top_margin_px": 138,
+    "lead_px": 0,
+    "preset": "hero",
+    "subject_bbox": [
+      316,
+      138,
+      708,
+      926
+    ],
+    "anchor": [
+      536.5,
+      926.0
+    ],
+    "opaque_area_px": 205689,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "efdb023b9714f66864aff678f7240ec0c34b22da5685a60416652b772d78481f",
+      "bytes": 317925,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "64e6a08373ee9f9e8e9110d615653b9fd252503e0f147ca0bd57626b648ea56b",
+      "bytes": 373626,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "0b57e535a7d108897f6891c08be23d6333e046bdaef3a50571e5087bb8d1e859",
+      "bytes": 1083092,
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "434a7261d9c94ef1dec04b7e15c9ba3bc554c152d87c359fcdc8d8cbad456759",
+      "bytes": 675
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "e92271f9d753cd7c425d781c3026faea46f2eb65fa515b59e8b71e06a9da038f",
+      "bytes": 1441
+    }
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "source_subject_bbox": [
+      502,
+      43,
+      969,
+      983
+    ],
+    "crop_box": [
+      496,
+      37,
+      975,
+      989
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.8382978723404255,
+    "offset": [
+      -104.56808510638302,
+      101.9531914893617
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 4116,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "prompt",
+    "run": "../prompt",
+    "take": null,
+    "source_name": "source.png",
+    "source_sha256": "0b57e535a7d108897f6891c08be23d6333e046bdaef3a50571e5087bb8d1e859",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 1.0,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 303651,
+      "outer_ring_px": 5120,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}
