@@ -1,10 +1,14 @@
-name: cle2-39-smoke
+name: workshop-smoke
 on:
+  push:
+    branches: [main]
   pull_request:
     paths:
       - 'tutorials/ai-hill-delivery/**'
       - '.github/workflows/cle2-39-smoke.yml'
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   browser:
     runs-on: ubuntu-24.04
