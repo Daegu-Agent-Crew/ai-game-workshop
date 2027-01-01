@@ -1,0 +1,29 @@
+{
+  "schema": "generate2dsprite.master_run.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.2.2"
+  },
+  "command": "prompt",
+  "created": "2027-01-01T09:10:59.295Z",
+  "name": "cloud-courier",
+  "class": "hero",
+  "finish": "hd",
+  "facing": "right",
+  "key": "#FF00FF",
+  "prompt": {
+    "path": "prompt.txt",
+    "sha256": "e92271f9d753cd7c425d781c3026faea46f2eb65fa515b59e8b71e06a9da038f",
+    "bytes": 1441
+  },
+  "spec": {
+    "path": "spec.json",
+    "sha256": "1bf9a51c48de7481513bcd3caba5c728f32400f8d902a5e7c327c56acf4cc47a",
+    "bytes": 554
+  },
+  "references": [],
+  "media": null,
+  "takes": [],
+  "status": "ok",
+  "warnings": []
+}
